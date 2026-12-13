@@ -1,0 +1,2 @@
+# fort.desktop for mac!
+its the same all dancing all loving fort.desktop on windows! but made for macos :) and also contains deep system intgreation like our windows version, this bulid is a WIP so expect bugs and rough edges this app may also not work too well on newer macos versions- as it targets macos 15 (Sequoia) and not 27

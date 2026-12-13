@@ -57,31 +57,31 @@ struct ContentView: View {
 
 struct PageOne: View {
     var body: some View {
-        Color.clear.navigationTitle("Page 1")
+        Color.clear.navigationTitle("Home")
     }
 }
 
 struct PageTwo: View {
     var body: some View {
-        Color.clear.navigationTitle("Page 2")
+        Color.clear.navigationTitle("Games")
     }
 }
 
 struct PageThree: View {
     var body: some View {
-        Color.clear.navigationTitle("Page 3")
+        Color.clear.navigationTitle("me")
     }
 }
 
 struct PageFour: View {
     var body: some View {
-        Color.clear.navigationTitle("Page 4")
+        Color.clear.navigationTitle("Social")
     }
 }
 
 struct PageFive: View {
     var body: some View {
-        Color.clear.navigationTitle("Page 5")
+        Color.clear.navigationTitle("Chat")
     }
 }
 

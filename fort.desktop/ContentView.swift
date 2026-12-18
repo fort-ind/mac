@@ -8,8 +8,8 @@
 import SwiftUI
 
 enum Page: String, CaseIterable, Identifiable {
-    case one = "Page 1"
-    case two = "Page 2"
+    case one = "Home"
+    case two = "Games"
     case three = "Page 3"
     case four = "Page 4"
     case five = "Page 5"

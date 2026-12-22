@@ -11,7 +11,7 @@ enum Page: String, CaseIterable, Identifiable {
     case one = "Home"
     case two = "Games"
     case three = "Page 3"
-    case four = "Page 4"
+    case four = "Social"
     case five = "Page 5"
 
     var id: Self { self }

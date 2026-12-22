@@ -13,5 +13,8 @@ struct fort_desktopApp: App {
         WindowGroup {
             ContentView()
         }
+        .commands {
+            CommandMenu("Social") {}
+        }
     }
 }

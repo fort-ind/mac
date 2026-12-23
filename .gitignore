@@ -10,3 +10,4 @@ build/
 *.dSYM
 *.dSYM.zip
 *.xcarchive
+Config/Local.xcconfig

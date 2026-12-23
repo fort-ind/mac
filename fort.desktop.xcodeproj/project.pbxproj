@@ -3,18 +3,8 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 56;
+	objectVersion = 77;
 	objects = {
-
-/* Begin PBXBuildFile section */
-		22FD949F30CE1F0300B07C6D /* fort_desktopApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22FD949E30CE1F0300B07C6D /* fort_desktopApp.swift */; };
-		22FD94A130CE1F0300B07C6D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22FD94A030CE1F0300B07C6D /* ContentView.swift */; };
-		22FD94A330CE1F0600B07C6D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 22FD94A230CE1F0600B07C6D /* Assets.xcassets */; };
-		22FD94A630CE1F0600B07C6D /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 22FD94A530CE1F0600B07C6D /* Preview Assets.xcassets */; };
-		22FD94B130CE1F0700B07C6D /* fort_desktopTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22FD94B030CE1F0700B07C6D /* fort_desktopTests.swift */; };
-		22FD94BB30CE1F0700B07C6D /* fort_desktopUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22FD94BA30CE1F0700B07C6D /* fort_desktopUITests.swift */; };
-		22FD94BD30CE1F0700B07C6D /* fort_desktopUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22FD94BC30CE1F0700B07C6D /* fort_desktopUITestsLaunchTests.swift */; };
-/* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
 		22FD94AD30CE1F0700B07C6D /* PBXContainerItemProxy */ = {
@@ -34,18 +24,36 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		22FD949B30CE1F0300B07C6D /* fort.desktop.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = fort.desktop.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		22FD949E30CE1F0300B07C6D /* fort_desktopApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = fort_desktopApp.swift; sourceTree = "<group>"; };
-		22FD94A030CE1F0300B07C6D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		22FD94A230CE1F0600B07C6D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		22FD94A530CE1F0600B07C6D /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
-		22FD94A730CE1F0600B07C6D /* fort_desktop.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = fort_desktop.entitlements; sourceTree = "<group>"; };
+		22FD949B30CE1F0300B07C6D /* fort.mac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = fort.mac.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		22FD94AC30CE1F0700B07C6D /* fort.desktopTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = fort.desktopTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		22FD94B030CE1F0700B07C6D /* fort_desktopTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = fort_desktopTests.swift; sourceTree = "<group>"; };
 		22FD94B630CE1F0700B07C6D /* fort.desktopUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = fort.desktopUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		22FD94BA30CE1F0700B07C6D /* fort_desktopUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = fort_desktopUITests.swift; sourceTree = "<group>"; };
-		22FD94BC30CE1F0700B07C6D /* fort_desktopUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = fort_desktopUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		F0A100000000000000000001 /* Base.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Base.xcconfig; sourceTree = "<group>"; };
+		F0A100000000000000000002 /* Debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Debug.xcconfig; sourceTree = "<group>"; };
+		F0A100000000000000000003 /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Release.xcconfig; sourceTree = "<group>"; };
+		F0A100000000000000000004 /* App.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = App.xcconfig; sourceTree = "<group>"; };
+		F0A100000000000000000005 /* UnitTests.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = UnitTests.xcconfig; sourceTree = "<group>"; };
+		F0A100000000000000000006 /* UITests.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = UITests.xcconfig; sourceTree = "<group>"; };
+		F0A100000000000000000011 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F0A100000000000000000012 /* fort.mac.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = fort.mac.entitlements; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		F0A100000000000000000021 /* fort.desktop */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = fort.desktop;
+			sourceTree = "<group>";
+		};
+		F0A100000000000000000022 /* fort.desktopTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = fort.desktopTests;
+			sourceTree = "<group>";
+		};
+		F0A100000000000000000023 /* fort.desktopUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = fort.desktopUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		22FD949830CE1F0300B07C6D /* Frameworks */ = {
@@ -75,9 +83,10 @@
 		22FD949230CE1F0300B07C6D = {
 			isa = PBXGroup;
 			children = (
-				22FD949D30CE1F0300B07C6D /* fort.desktop */,
-				22FD94AF30CE1F0700B07C6D /* fort.desktopTests */,
-				22FD94B930CE1F0700B07C6D /* fort.desktopUITests */,
+				F0A100000000000000000010 /* Config */,
+				F0A100000000000000000021 /* fort.desktop */,
+				F0A100000000000000000022 /* fort.desktopTests */,
+				F0A100000000000000000023 /* fort.desktopUITests */,
 				22FD949C30CE1F0300B07C6D /* Products */,
 			);
 			sourceTree = "<group>";
@@ -85,48 +94,26 @@
 		22FD949C30CE1F0300B07C6D /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				22FD949B30CE1F0300B07C6D /* fort.desktop.app */,
+				22FD949B30CE1F0300B07C6D /* fort.mac.app */,
 				22FD94AC30CE1F0700B07C6D /* fort.desktopTests.xctest */,
 				22FD94B630CE1F0700B07C6D /* fort.desktopUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		22FD949D30CE1F0300B07C6D /* fort.desktop */ = {
+		F0A100000000000000000010 /* Config */ = {
 			isa = PBXGroup;
 			children = (
-				22FD949E30CE1F0300B07C6D /* fort_desktopApp.swift */,
-				22FD94A030CE1F0300B07C6D /* ContentView.swift */,
-				22FD94A230CE1F0600B07C6D /* Assets.xcassets */,
-				22FD94A730CE1F0600B07C6D /* fort_desktop.entitlements */,
-				22FD94A430CE1F0600B07C6D /* Preview Content */,
+				F0A100000000000000000001 /* Base.xcconfig */,
+				F0A100000000000000000002 /* Debug.xcconfig */,
+				F0A100000000000000000003 /* Release.xcconfig */,
+				F0A100000000000000000004 /* App.xcconfig */,
+				F0A100000000000000000005 /* UnitTests.xcconfig */,
+				F0A100000000000000000006 /* UITests.xcconfig */,
+				F0A100000000000000000011 /* Info.plist */,
+				F0A100000000000000000012 /* fort.mac.entitlements */,
 			);
-			path = fort.desktop;
-			sourceTree = "<group>";
-		};
-		22FD94A430CE1F0600B07C6D /* Preview Content */ = {
-			isa = PBXGroup;
-			children = (
-				22FD94A530CE1F0600B07C6D /* Preview Assets.xcassets */,
-			);
-			path = "Preview Content";
-			sourceTree = "<group>";
-		};
-		22FD94AF30CE1F0700B07C6D /* fort.desktopTests */ = {
-			isa = PBXGroup;
-			children = (
-				22FD94B030CE1F0700B07C6D /* fort_desktopTests.swift */,
-			);
-			path = fort.desktopTests;
-			sourceTree = "<group>";
-		};
-		22FD94B930CE1F0700B07C6D /* fort.desktopUITests */ = {
-			isa = PBXGroup;
-			children = (
-				22FD94BA30CE1F0700B07C6D /* fort_desktopUITests.swift */,
-				22FD94BC30CE1F0700B07C6D /* fort_desktopUITestsLaunchTests.swift */,
-			);
-			path = fort.desktopUITests;
+			path = Config;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -144,9 +131,12 @@
 			);
 			dependencies = (
 			);
+			fileSystemSynchronizedGroups = (
+				F0A100000000000000000021 /* fort.desktop */,
+			);
 			name = fort.desktop;
 			productName = fort.desktop;
-			productReference = 22FD949B30CE1F0300B07C6D /* fort.desktop.app */;
+			productReference = 22FD949B30CE1F0300B07C6D /* fort.mac.app */;
 			productType = "com.apple.product-type.application";
 		};
 		22FD94AB30CE1F0700B07C6D /* fort.desktopTests */ = {
@@ -161,6 +151,9 @@
 			);
 			dependencies = (
 				22FD94AE30CE1F0700B07C6D /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F0A100000000000000000022 /* fort.desktopTests */,
 			);
 			name = fort.desktopTests;
 			productName = fort.desktopTests;
@@ -180,6 +173,9 @@
 			dependencies = (
 				22FD94B830CE1F0700B07C6D /* PBXTargetDependency */,
 			);
+			fileSystemSynchronizedGroups = (
+				F0A100000000000000000023 /* fort.desktopUITests */,
+			);
 			name = fort.desktopUITests;
 			productName = fort.desktopUITests;
 			productReference = 22FD94B630CE1F0700B07C6D /* fort.desktopUITests.xctest */;
@@ -192,8 +188,8 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1420;
-				LastUpgradeCheck = 1420;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
 				TargetAttributes = {
 					22FD949A30CE1F0300B07C6D = {
 						CreatedOnToolsVersion = 14.2;
@@ -209,7 +205,7 @@
 				};
 			};
 			buildConfigurationList = 22FD949630CE1F0300B07C6D /* Build configuration list for PBXProject "fort.desktop" */;
-			compatibilityVersion = "Xcode 14.0";
+			preferredProjectObjectVersion = 77;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -233,8 +229,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				22FD94A630CE1F0600B07C6D /* Preview Assets.xcassets in Resources */,
-				22FD94A330CE1F0600B07C6D /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -259,8 +253,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				22FD94A130CE1F0300B07C6D /* ContentView.swift in Sources */,
-				22FD949F30CE1F0300B07C6D /* fort_desktopApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -268,7 +260,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				22FD94B130CE1F0700B07C6D /* fort_desktopTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -276,8 +267,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				22FD94BD30CE1F0700B07C6D /* fort_desktopUITestsLaunchTests.swift in Sources */,
-				22FD94BB30CE1F0700B07C6D /* fort_desktopUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -299,232 +288,57 @@
 /* Begin XCBuildConfiguration section */
 		22FD94BE30CE1F0700B07C6D /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = F0A100000000000000000002 /* Debug.xcconfig */;
 			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = dwarf;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_TESTABILITY = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GCC_DYNAMIC_NO_PIC = NO;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = (
-					"DEBUG=1",
-					"$(inherited)",
-				);
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				MACOSX_DEPLOYMENT_TARGET = 11.0;
-				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
-				MTL_FAST_MATH = YES;
-				ONLY_ACTIVE_ARCH = YES;
-				SDKROOT = macosx;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
 			name = Debug;
 		};
 		22FD94BF30CE1F0700B07C6D /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = F0A100000000000000000003 /* Release.xcconfig */;
 			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				ENABLE_NS_ASSERTIONS = NO;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				MACOSX_DEPLOYMENT_TARGET = 11.0;
-				MTL_ENABLE_DEBUG_INFO = NO;
-				MTL_FAST_MATH = YES;
-				SDKROOT = macosx;
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
 			};
 			name = Release;
 		};
 		22FD94C130CE1F0700B07C6D /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = F0A100000000000000000004 /* App.xcconfig */;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = fort.desktop/fort_desktop.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"fort.desktop/Preview Content\"";
-				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/../Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.fortind.lunar.fort-desktop";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
 		};
 		22FD94C230CE1F0700B07C6D /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = F0A100000000000000000004 /* App.xcconfig */;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = fort.desktop/fort_desktop.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"fort.desktop/Preview Content\"";
-				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/../Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.fortind.lunar.fort-desktop";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
 		};
 		22FD94C430CE1F0700B07C6D /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = F0A100000000000000000005 /* UnitTests.xcconfig */;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				MACOSX_DEPLOYMENT_TARGET = 11.0;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.fortind.lunar.fort-desktopTests";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/fort.desktop.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/fort.desktop";
 			};
 			name = Debug;
 		};
 		22FD94C530CE1F0700B07C6D /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = F0A100000000000000000005 /* UnitTests.xcconfig */;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				MACOSX_DEPLOYMENT_TARGET = 11.0;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.fortind.lunar.fort-desktopTests";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/fort.desktop.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/fort.desktop";
 			};
 			name = Release;
 		};
 		22FD94C730CE1F0700B07C6D /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = F0A100000000000000000006 /* UITests.xcconfig */;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.fortind.lunar.fort-desktopUITests";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TEST_TARGET_NAME = fort.desktop;
 			};
 			name = Debug;
 		};
 		22FD94C830CE1F0700B07C6D /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = F0A100000000000000000006 /* UITests.xcconfig */;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.fortind.lunar.fort-desktopUITests";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TEST_TARGET_NAME = fort.desktop;
 			};
 			name = Release;
 		};

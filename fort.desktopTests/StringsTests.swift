@@ -3,12 +3,17 @@ import Testing
 @testable import fort_desktop
 
 struct StringsTests {
-    @Test(arguments: Page.allCases)
-    func pageTitlesExist(page: Page) {
-        #expect(Strings.text(page.titleKey) != page.titleKey)
+    @Test(arguments: SettingsTab.allCases)
+    func settingsTitlesExist(tab: SettingsTab) {
+        #expect(Strings.text(tab.titleKey) != tab.titleKey)
     }
 
-    @Test(arguments: ["common.cancel", "debug.tier", "debug.tier.fixtures", "menu.social"])
+    @Test(arguments: SidebarSection.all.compactMap(\.titleKey))
+    func sectionTitlesExist(key: String) {
+        #expect(Strings.text(key) != key)
+    }
+
+    @Test(arguments: ["common.cancel", "debug.tier", "debug.tier.fixtures", "debug.sample.note", "debug.sample.user"])
     func keysExist(key: String) {
         #expect(Strings.text(key) != key)
     }

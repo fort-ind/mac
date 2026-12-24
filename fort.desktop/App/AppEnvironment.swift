@@ -6,9 +6,11 @@ final class AppEnvironment {
 
     let options: LaunchOptions
     let preferences: Preferences
+    let windows: WindowRegistry
 
-    init(options: LaunchOptions = .current, preferences: Preferences = Preferences()) {
+    init(options: LaunchOptions = .current) {
         self.options = options
-        self.preferences = preferences
+        preferences = Preferences(defaults: options.defaults())
+        windows = WindowRegistry(preferences: preferences, startPlace: options.place)
     }
 }

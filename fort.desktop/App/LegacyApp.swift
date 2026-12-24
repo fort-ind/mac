@@ -4,12 +4,17 @@ struct LegacyApp: App {
     @NSApplicationDelegateAdaptor(AppDelegate.self) private var delegate
 
     var body: some Scene {
-        WindowGroup {
-            ContentView()
-                .environmentObject(AppEnvironment.shared.preferences)
+        WindowGroup(id: SceneID.main) {
+            MainWindow()
+                .fortEnvironment()
         }
+        .windowToolbarStyle(UnifiedWindowToolbarStyle())
         .commands {
-            AppCommands()
+            AppCommands(windows: AppEnvironment.shared.windows, preferences: AppEnvironment.shared.preferences)
+        }
+        Settings {
+            SettingsView()
+                .fortEnvironment()
         }
     }
 }

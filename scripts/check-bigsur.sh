@@ -17,6 +17,12 @@ fail() {
     failed=yes
 }
 
+in_system() {
+    otool -arch "$1" -l "$app/Contents/MacOS/fort.mac" |
+        awk '$1 == "cmd" { rpath = ($2 == "LC_RPATH") } $1 == "path" && rpath { print $2 }' |
+        grep -qxF /usr/lib/swift && grep -qxF "/usr/lib/swift/$2" "$ROOT/scripts/bigsur-libraries.txt"
+}
+
 [ -x "$app/Contents/MacOS/fort.mac" ] || { fail "no app at $app"; exit 1; }
 
 signature="$(codesign -dvv "$app" 2>&1)"
@@ -50,7 +56,8 @@ for binary in "${binaries[@]}"; do
             [ -n "$library" ] || continue
             case "$library" in
                 @rpath/*)
-                    [ -e "$app/Contents/Frameworks/${library#@rpath/}" ] || fail "$name ($architecture) needs $library, which is not embedded" ;;
+                    in_system "$architecture" "${library#@rpath/}" || [ -e "$app/Contents/Frameworks/${library#@rpath/}" ] ||
+                        fail "$name ($architecture) needs $library, which is not embedded" ;;
                 *)
                     grep -qxF "$library" "$ROOT/scripts/bigsur-libraries.txt" || fail "$name ($architecture) strongly links $library, which is not on the macOS 11 list" ;;
             esac

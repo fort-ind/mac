@@ -8,6 +8,7 @@
 /usr/lib/libc++.1.dylib
 /usr/lib/libobjc.A.dylib
 /usr/lib/swift/libswiftCore.dylib
+/usr/lib/swift/libswiftCoreGraphics.dylib
 /usr/lib/swift/libswiftDispatch.dylib
 /usr/lib/swift/libswiftFoundation.dylib
 /usr/lib/swift/libswiftObjectiveC.dylib

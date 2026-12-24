@@ -29,5 +29,8 @@ struct TierTests {
         let full = LaunchOptions(environment: ["FORT_FIXTURES": "1", "FORT_APPEARANCE": "dark"])
         #expect(full.usesFixtures)
         #expect(full.appearance == .dark)
+        #expect(empty.place == nil)
+        #expect(LaunchOptions(environment: ["FORT_ROUTE": "note:1"]).place == .route(.note("1")))
+        #expect(LaunchOptions(environment: ["FORT_ROUTE": "timeline:home"]).place == .section(.timeline(.home)))
     }
 }
